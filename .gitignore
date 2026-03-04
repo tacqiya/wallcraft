@@ -1,0 +1,38 @@
+# Node.js
+node_modules/
+.env
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Vite
+/dist
+
+# Mac system files
+.DS_Store
+
+# Thumbnails and uploads (server)
+server/uploads/
+server/thumbnails/
+
+# Logs
+logs/
+*.log
+
+# Build output
+client/dist/
+
+# IDE and editor folders
+.vscode/
+.idea/
+
+# Misc
+*.local
+*.sublime-workspace
+*.sublime-project
+
+# Coverage
+coverage/
+
+# Optional: OS generated files
+Thumbs.db
